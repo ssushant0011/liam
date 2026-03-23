@@ -7,7 +7,7 @@
   },
   "main": "src/index.ts",
   "dependencies": {
-    "@langchain/core": "0.3.55",
+    "@langchain/core": "0.3.80",
     "@langchain/openai": "0.5.10",
     "@liam-hq/db": "workspace:*",
     "@liam-hq/db-structure": "workspace:*",
@@ -19,9 +19,9 @@
     "@trigger.dev/sdk": "3.3.17",
     "@valibot/to-json-schema": "1.0.0",
     "langfuse-langchain": "3.37.2",
-    "minimatch": "10.0.1",
+    "minimatch": "10.2.3",
     "uuid": "11.1.0",
-    "valibot": "1.1.0",
+    "valibot": "1.2.0",
     "yaml": "2.8.0"
   },
   "devDependencies": {
