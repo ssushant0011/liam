@@ -44,7 +44,7 @@
     "langfuse": "3.37.2",
     "langfuse-vercel": "3.37.2",
     "lucide-react": "0.510.0",
-    "next": "15.3.2",
+    "next": "15.5.15",
     "react": "18.3.1",
     "react-dom": "18",
     "react-markdown": "10.1.0",
@@ -53,7 +53,7 @@
     "resend": "4.5.1",
     "ts-pattern": "5.7.0",
     "valibot": "1.1.0",
-    "yaml": "2.8.0"
+    "yaml": "2.8.3"
   },
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
